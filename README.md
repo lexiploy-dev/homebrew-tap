@@ -4,4 +4,4 @@
 brew install lexiploy-dev/tap/lexiploy
 ```
 
-The formula is updated by the release workflow of [lexiploy-dev/cli](https://github.com/lexiploy-dev/cli). Do not edit it by hand.
+The formula is updated within an hour of each [lexiploy-dev/cli](https://github.com/lexiploy-dev/cli) release by the Update workflow. Do not edit it by hand.
