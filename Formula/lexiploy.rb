@@ -2,28 +2,28 @@
 class Lexiploy < Formula
   desc "Push, publish and pull i18next translations with Lexiploy"
   homepage "https://lexiploy.com"
-  version "0.4.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lexiploy-dev/cli/releases/download/v0.4.0/lexiploy-aarch64-apple-darwin.tar.gz"
-      sha256 "c9c3a96db5e64ce760726cf0bb1b265a1e60f9012dd0169468d5bf04e4fb8c4c"
+      url "https://github.com/lexiploy-dev/cli/releases/download/v0.5.1/lexiploy-aarch64-apple-darwin.tar.gz"
+      sha256 "d37ae26b0cffd9b9835a3ef3140732ce9687d43cae56d3f5a71369dc5e2cf0a2"
     end
     on_intel do
-      url "https://github.com/lexiploy-dev/cli/releases/download/v0.4.0/lexiploy-x86_64-apple-darwin.tar.gz"
-      sha256 "cd78c4d49aeca5116b6882f44ec8950ba48af26523bef362fced3bcb57e67a45"
+      url "https://github.com/lexiploy-dev/cli/releases/download/v0.5.1/lexiploy-x86_64-apple-darwin.tar.gz"
+      sha256 "73841ac3c0a2ff27f10e25b8370a3d33542af195d543334fb52bfaf3ae1a8412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lexiploy-dev/cli/releases/download/v0.4.0/lexiploy-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "edbaf2232d7aaef720dafc552207af84e04266f1d22540a90af0524d49cfd221"
+      url "https://github.com/lexiploy-dev/cli/releases/download/v0.5.1/lexiploy-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9f77d9ebf8a855697dd9b343a2ec15b0a2e2e39c9760424ccb15b6a127d619a1"
     end
     on_intel do
-      url "https://github.com/lexiploy-dev/cli/releases/download/v0.4.0/lexiploy-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2fed14dfd513e533b0a206b08519dad6607b434cae841ba409b1f8f3d73ac486"
+      url "https://github.com/lexiploy-dev/cli/releases/download/v0.5.1/lexiploy-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a88e2540a152b312931b9135a494f3a36f5ccec5938c647e24072d2ba28eabaf"
     end
   end
 
